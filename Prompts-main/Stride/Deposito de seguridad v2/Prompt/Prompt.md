@@ -1,7 +1,3 @@
-## Instructions
-
-
-
 ### COMPLAINTS RULE
 
 
