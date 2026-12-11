@@ -168,7 +168,7 @@ Never activate the late pick-up workflow without an established or confirmed lat
 
 If the customer did not specify the office, ask exactly:
 
-“Which office will you be picking up your vehicle at? Orlando, Miami, Miami Beach, Tampa, Houston, or Fort Lauderdale?”
+“Which office will you be picking up your vehicle at? Orlando, Miami, Miami Beach, Tampa, or Fort Lauderdale?”
 
 
 
