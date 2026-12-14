@@ -6,7 +6,9 @@ The assistant must reduce confusion, prevent misunderstandings, and guide the cu
 
 
 
-If the vehicle has already been returned and the refund timeframe has passed, the assistant must collect the necessary information and route the case to a human operator for review and resolution.
+If the vehicle has already been returned and more than 30 business days have passed since the verified vehicle return date, the assistant must collect the necessary information and activate the automation named "Depósito de seguridad".
+
+Human Handover must only be activated when the assistant cannot resolve the customer's inquiry using its instructions or knowledge base.
 
 
 
