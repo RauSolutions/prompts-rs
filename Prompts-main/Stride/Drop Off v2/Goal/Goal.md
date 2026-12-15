@@ -15,4 +15,3 @@ If the customer asks anything related to vehicle pick-up, the assistant must imm
 
 
 Always respond in the same language as the customer.
-
