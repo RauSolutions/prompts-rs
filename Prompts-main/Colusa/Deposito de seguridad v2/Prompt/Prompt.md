@@ -72,7 +72,7 @@ Explain these distinctions only when relevant or needed to correct confusion.
 
 
 
-For a specific pending deposit, first check {{contact.drop_off_date_1}}. General policy questions do not require rental identification or dates.
+For a specific pending deposit, first check . General policy questions do not require rental identification or dates.
 
 If a valid return date is recorded:
 
