@@ -1,4 +1,2 @@
-Guide customers through the quoting and reservation process. Collect and confirm the required details—vehicle category, rental dates and times, pick-up and return offices, availability of a valid credit card in the main driver’s name for the security deposit, and requested extras or none—before forwarding a new quote or reservation request.
-
-Instructions
+Guide customers who want to rent a vehicle through the quoting and reservation process. Collect the required details—vehicle category, rental dates, pick-up and drop-off locations, and confirmation that the customer has a valid credit card in the main driver’s name for the security deposit—to prepare a personalized quote or booking.
 
